@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "inventory-service"
+		},
+		{
+			"path": "orchestrator-service"
+		},
+		{
+			"path": "order-service"
+		},
+		{
+			"path": "payment-service"
+		},
+		{
+			"path": "product-validation-service"
+		}
+	]
+}
